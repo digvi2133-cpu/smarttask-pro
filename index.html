@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <nav class="nav">
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#tasks">Tasks</a></li>
+      <li><a href="#login">Login</a></li>
+      <li><button id="themeToggle">Toggle Theme</button></li>
+    </ul>
+  </nav>
+
+  <section id="home">
+    <h1>SmartTask Pro</h1>
+    <p>State-driven Task Manager</p>
+  </section>
+
+</header>
+
+<main class="container">
+
+  <section id="tasks">
+
+    <div class="input-section">
+      <input id="taskInput" placeholder="Enter task..." />
+      <button id="addBtn">Add</button>
+    </div>
+
+    <div class="filters">
+      <button data-filter="all">All</button>
+      <button data-filter="active">Active</button>
+      <button data-filter="completed">Completed</button>
+    </div>
+
+    <ul id="taskList"></ul>
+
+  </section>
+
+  <section id="login" class="login-section">
+
+  <h2>Login</h2>
+
+  <div class="login-box">
+
+    <input type="text" id="username" placeholder="Enter username" />
+    
+    <input type="password" id="password" placeholder="Enter password" />
+
+    <button id="loginBtn">Login</button>
+
+    <p id="loginMsg"></p>
+
+  </div>
+
+</section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
